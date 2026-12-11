@@ -1,0 +1,8 @@
+# Tested versions. "crewai[google-genai]" is REQUIRED: without the extra,
+# CrewAI cannot talk to Gemini and the server crashes on the first request.
+crewai[google-genai]==1.15.51
+crewai-tools==1.15.51
+fastapi>=0.115
+uvicorn[standard]>=0.30
+pypdf>=5.0
+ddgs>=9.0
