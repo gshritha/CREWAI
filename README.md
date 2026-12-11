@@ -3,7 +3,7 @@
 Five CrewAI projects in **one FastAPI backend**, with a demo dashboard.
 Open the deployed link in a browser, pick a project, type an input and see the output.
 
-**Live demo:** `https://YOUR-SERVICE.onrender.com` (replace after deploying)
+**Live demo:** `https://crewai-p6cs.onrender.com/` (replace after deploying)
 
 | Route | Project | CrewAI pattern |
 |---|---|---|
